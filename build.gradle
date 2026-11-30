@@ -7,7 +7,7 @@ buildscript {
         }
     }
     dependencies {
-        classpath 'pl.allegro.tech.build:axion-release-plugin:1.21.4'
+        classpath 'pl.allegro.tech.build:axion-release-plugin:1.21.5'
         classpath 'com.fizzpod:gradle-extended-info-plugin:16.0.3'
         classpath 'com.fizzpod:gradle-gitignore-plugin:6.0.2'
         classpath 'com.fizzpod:gradle-layout-plugin:7.0.0'
@@ -36,7 +36,7 @@ compileGroovy {
 */
 
 dependencies {
-    runtimeOnly 'pl.allegro.tech.build:axion-release-plugin:1.21.4'
+    runtimeOnly 'pl.allegro.tech.build:axion-release-plugin:1.21.5'
     runtimeOnly 'com.fizzpod:gradle-gitignore-plugin:6.0.2'
     runtimeOnly 'com.fizzpod:gradle-extended-info-plugin:16.0.3'
     runtimeOnly 'com.fizzpod:gradle-pater-build-plugin:4.1.2'
